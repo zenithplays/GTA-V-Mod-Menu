@@ -8,7 +8,7 @@ Take your Los Santos experience to the next level with **GTA V Enhanced Mod Menu
 
 ---
 
-<img width="100%" alt="GTA V Mod Menu UI" src="pic.jpg" />
+<img width="960" height="540" alt="pic" src="https://github.com/user-attachments/assets/9fb1c8dc-7be4-4ded-8c6d-0908845f5420" />
 
 ---
 
