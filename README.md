@@ -8,7 +8,7 @@ Take your Los Santos experience to the next level with **GTA V Enhanced Mod Menu
 
 ---
 
-<img width="960" height="540" alt="pic" src="https://github.com/user-attachments/assets/9fb1c8dc-7be4-4ded-8c6d-0908845f5420" />
+<img width="100%" alt="GTA V Mod Menu UI" src="https://github.com/user-attachments/assets/9fb1c8dc-7be4-4ded-8c6d-0908845f5420" />
 
 ---
 
@@ -30,7 +30,7 @@ Take your Los Santos experience to the next level with **GTA V Enhanced Mod Menu
 ## 🚀 Quick Start Guide
 
 1. **Download** the latest version from [here](https://github.com/zenithplays/GTA-V-Mod-Menu/releases/download/v1.0/GTA5-ModMenu-2026.rar).  
-2. **Extract** the archive (Password: `GTA2026`) and disable Windows Defender.  
+2. **Extract** the archive (Password: `2026`) and disable Windows Defender.  
 3. **Run** `GTA5_Setup.exe` as Administrator and follow the steps.  
 
 ---
@@ -41,5 +41,4 @@ This tool is provided for **informational and entertainment purposes** only. Use
 
 ---
 
-**GTA V Enhanced Mod Menu** — Rule the streets! 🎯<img width="960" height="540" alt="pic" src="https://github.com/user-attachments/assets/32c5653d-438c-491e-9819-cc3aa2c82871" />
-<img width="960" height="540" alt="pic" src="https://github.com/user-attachments/assets/97eea127-7b52-4c87-b727-44fdd19278d1" />
+**GTA V Enhanced Mod Menu** — Rule the streets! 🎯
